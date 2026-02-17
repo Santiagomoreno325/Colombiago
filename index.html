@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColombiaGo</title>
+    <link rel="stylesheet" href="Styles.css">
+<link rel="stylesheet" href="Img">
+<link rel="stylesheet" href="js/javascrit.js">
+</head>
+<body>
+<div class="accesibilidad-panel">
+  <button onclick="toggleDarkMode()" title="Modo oscuro/claro">⏺</button>
+  <button onclick="changeFontSize(-1)" title="Reducir tamaño">A-</button>
+  <button onclick="changeFontSize(1)" title="Aumentar tamaño">A+</button>
+</div>
+
+
+<!-- Menu navegacion -->
+    <header class="header">
+        <div class="menu-container">
+            <a href="#" class="logo"><b><h1>ColombiaGo</b></h1></a>
+             <div class="auth-links">
+           <a href="#iniciar" class="btn-login">Iniciar sesión</a>
+           <a href="#registro" class="btn-register">Regístrarse</a>
+        </div>
+            <input type="checkbox" id="menu"/>
+
+            <label for="menu">
+
+                <img src="Img/menu.png" class="menu-icono" alt="">
+
+            </label> 
+            <nav class="navbar">
+                <ul>
+
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#destinos">Nuestros destinos</a></li>
+                    <li><a href="#reseñas">Reseñas de usuarios</a></li>
+                    <li><a href="#contactos">Contactos</a></li>
+
+                </ul>
+
+            </nav>
+  
+        </div>
+        
+    </header>
+
+<!-- Imagenes colombiaGo -->
+ 
+  <section class="colombia" id="destinos">
+    <h1>Nuestros destinos</h1>
+    <br>
+  <div class="grid-colombia">
+    <div class="img" style="background-image: url('Img/Bogota.png');">
+      <h2>Bogotá</h2>
+      <a href="#">+ Ver más</a>
+    </div>
+    <div class="img" style="background-image: url('Img/Cartagena.png');">
+      <h2>Cartagena</h2>
+      <a href="#">+ Ver más</a>
+    </div>
+    <div class="img" style="background-image: url('Img/Medellin.png');">
+      <h2>Medellín</h2>
+      <a href="#">+ Ver más</a>
+    </div>
+    <div class="img" style="background-image: url('Img/Villavicencio.png');">
+      <h2>Villavicencio</h2>
+      <a href="#">+ Ver más</a>
+    </div>
+    <div class="img" style="background-image: url('Img/Cali.png');">
+      <h2>Cali</h2>
+      <a href="#">+ Ver más</a>
+    </div>
+    <div class="img" style="background-image: url('Img/Santa marta.png');">
+      <h2>Santa Marta</h2>
+      <a href="#">+ Ver más</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- Reseñas de usuarios -->
+
+<section class="reseñass" id="reseñas">
+  <h2>Conoce la experiencia de otros</h2>
+  <p>Se parte de nuestra comunidad, etiqueta tus increíbles fotos con el #ColombiGo</p>
+  <div class="reseñas-container">
+    <div class="card-reseña">
+      <img src="Img/ChatGPT Image.png" alt="satisfaccion">
+      <p>Los tours y actividades estaban bien organizados y los guías fueron muy profesionales y amables. La atención al cliente fue excepcional, siempre atentos y dispuestos a ayudar. Gracias a ellos, mi viaje fue inolvidable."</p>
+       <br>
+       <h3>Andres D.</h3>
+      <p>⭐⭐⭐⭐⭐</p>
+    </div>
+    <div class="card-reseña">
+      <img src="Img/ChatGPT Image.png" alt="satisfaccion">
+       <p>La web es muy intuitiva y ofrece recomendaciones muy útiles para conocer Colombia. Además, el equipo estuvo siempre disponible para resolver mis dudas rápidamente.
+       <br>
+       Muy recomendable para quienes buscan una experiencia sin complicaciones."</p>
+       <br>
+       <h3>Vulter A.</h3>
+      <p>⭐⭐⭐⭐⭐</p>
+    </div>
+    <div class="card-reseña">
+      <img src="Img/ChatGPT Image.png" alt="satisfaccion">
+       <p>La planificación fue impecable, con atención personalizada en todo momento. Me encantó la facilidad para reservar y la información clara sobre cada destino. Sin duda, volveré a usarla para mis próximas aventuras."</p>
+       <br>
+       <h3>Mia R.</h3>
+      <p>⭐⭐⭐⭐⭐</p>
+    </div>
+  </div>
+  <button class="btn">Ver más</button>
+</section>
+
+<!-- apartados -->
+<section id="acerca-de-nosotros" class="info-section">
+  <h2>Acerca de nosotros</h2>
+  <p>ColombiaGo es una agencia de viajes digital 100% colombiana, dedicada a conectar a viajeros de todo el mundo con los rincones más hermosos del país. Fundada en 2020, nuestra misión es ofrecer experiencias únicas, seguras y culturales a través de paquetes turísticos personalizados y sostenibles.</p>
+</section>
+
+<section id="blogs" class="info-section">
+  <h2>Blogs</h2>
+  <p>Descubre historias de viaje, recomendaciones locales, gastronomía, cultura y consejos útiles para planear tu próxima aventura por Colombia.</p>
+</section>
+
+<section id="reserva-viajes" class="info-section">
+  <h2>Reserva tus viajes</h2>
+  <p>Selecciona tu destino ideal y nosotros nos encargamos del resto. Con ColombiaGo puedes planear tu viaje en minutos y disfrutar sin preocupaciones.</p>
+</section>
+
+<section id="aplicar-proveedor" class="info-section">
+  <h2>Aplicar como proveedor</h2>
+  <p>Si tienes un hotel, agencia local o experiencia turística para ofrecer, únete a nuestra red de aliados y crece con nosotros. Aplica aquí.</p>
+</section>
+
+<section id="soporte" class="info-section">
+  <h2>Soporte</h2>
+  <p>Estamos disponibles para ayudarte en todo momento. Escribe tus preguntas, inquietudes o solicitudes a nuestro centro de soporte.</p>
+</section>
+
+<section id="terminos-condiciones" class="info-section">
+  <h2>Términos y condiciones</h2>
+  <p>Lee los términos que rigen el uso de nuestros servicios, reservas, cancelaciones y condiciones de uso general del sitio ColombiaGo.</p>
+</section>
+
+<section id="politica-privacidad" class="info-section">
+  <h2>Política de privacidad</h2>
+  <p>Tu privacidad es importante para nosotros. Conoce cómo usamos, almacenamos y protegemos tus datos personales al usar nuestra plataforma.</p>
+</section>
+
+<section id="faq" class="info-section">
+  <h2>Preguntas frecuentes</h2>
+  <p>Respuestas a las dudas más comunes sobre reservas, pagos, reembolsos y destinos en Colombia.</p>
+</section>
+
+<section id="trabaja-nosotros" class="info-section">
+  <h2>Trabaja con nosotros</h2>
+  <p>¿Te apasiona el turismo y Colombia? En ColombiaGo buscamos personas comprometidas, creativas y con amor por los viajes. Conoce nuestras vacantes y oportunidades profesionales.</p>
+</section>
+
+<section id="legal" class="info-section">
+  <h2>Información legal</h2>
+  <p>ColombiaGo es una marca registrada bajo la razón social VIAJES COLOMBIA S.A.S. Cumplimos con las leyes nacionales e internacionales relacionadas con turismo, comercio electrónico y protección de datos personales. Todos los derechos reservados. Para asuntos legales, contáctanos en legal@colombiago.com.</p>
+</section>
+
+<!-- Contacto ColombiaGo -->
+
+<footer class="contactos" id="contactos">
+  <div class="contactos-container">
+    <div class="contactos-col">
+      <h2>ColombiaGo</h2>
+      <br>
+      <div class="social-icons">
+        <a href="#"><img src="Img/faceee.png" alt="Facebook"></a>
+        <a href="#"><img src="Img/Twittere.png" alt="Twitter"></a>
+        <a href="#"><img src="Img/Instagramm.png" alt="Instagram"></a>
+      </div>
+    </div>
+
+    <div class="contactos-col">
+      <h4>Explora</h4>
+      <ul>
+        <li><a href="#acerca-de-nosotros">Acerca de nosotros</a></li>
+        <li><a href="#blogs">Blogs</a></li>
+        <li><a href="#destinos">Reserva tus viajes</a></li>
+      </ul>
+    </div>
+
+    <div class="contactos-col">
+      <h4>Trabaja con nosotros</h4>
+      <ul>
+        <li><a href="#aplicar-proveedor">Aplicar como proveedor</a></li>
+        <li><a href="#soporte">Soporte</a></li>
+        <li><a href="#trabaja-nosotros">Ver más</a></li>
+      </ul>
+    </div>
+
+    <div class="contactos-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="#terminos-condiciones">Términos y condiciones</a></li>
+        <li><a href="#politica-privacidad">Política de privacidad</a></li>
+        <li><a href="#faq">Preguntas frecuentes</a></li>
+      </ul>
+    </div>
+
+    <div class="contactos-col">
+      <div class="app-links">
+        <img src="Img/Metodos.png" alt="Métodos de pago">
+        <img src="Img/Store.png" alt="App Store">
+      </div>
+    </div>
+  </div>
+  
+</footer>
+
+
+<div id="modal" class="modal oculto">
+  <div class="modal-content">
+    <span class="cerrar" id="cerrarModal">&times;</span>
+
+    <div id="login-form" class="formulario oculto">
+      <h2>Iniciar sesión</h2>
+      <input type="email" placeholder="Correo electrónico" required>
+      <input type="password" placeholder="Contraseña" required>
+      <button>Entrar</button>
+    </div>
+
+    <div id="registro-form" class="formulario oculto">
+      <h2>Crear cuenta</h2>
+      <input type="text" placeholder="Nombre" required>
+      <input type="email" placeholder="Correo electrónico" required>
+      <input type="password" placeholder="Contraseña" required>
+      <button>Registrarse</button>
+    </div>
+  </div>
+</div>
+
+
+
+<script src="scripts.js"></script>
+</body>
+</html> 
